@@ -1,6 +1,5 @@
 @file:OptIn(ExperimentalTime::class)
 
-import org.jetbrains.kotlin.gradle.ExperimentalWasmDsl
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 import kotlin.time.Clock
 import kotlin.time.ExperimentalTime
@@ -37,13 +36,9 @@ kotlin {
     }
   }
 
-  @OptIn(ExperimentalWasmDsl::class)
   wasmJs {
     browser()
     binaries.library()
-
-//    // See https://youtrack.jetbrains.com/issue/CMP-4906
-//    binaries.executable()
   }
 
   android {
